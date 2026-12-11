@@ -55,23 +55,24 @@
     },
     {
       id: "pdi-2025-2029",
-      title: "Planul de Dezvoltare Instituțională (PDI 2025-2029)",
+      title: "Planul de Dezvoltare Instituțională al Școlii Gimnaziale Tansa pentru perioada 2025–2029",
       url: "noutate.html?id=pdi-2025-2029",
       date: "2025-10-02",
       dateFormatted: "2 oct. 2025",
-      excerpt: "A fost aprobat și publicat Planul de Dezvoltare Instituțională al Școlii Gimnaziale Tansa pentru perioada 2025-2029. Deschideți pagina dedicată și documentul PDF.",
+      excerpt: "Documentul strategic al Școlii Gimnaziale Tansa (nr. înreg. 631/07.10.2025), avizat în Consiliul Profesoral (23.09.2025) și aprobat în Consiliul de Administrație (02.10.2025).",
       isNew: false,
-      keywords: "pdi plan dezvoltare institutionala strategie 2025 2029 aprobare documente",
-      eyebrow: "DOCUMENTE OFICIALE &bull; PUBLICAȚIE 2 OCTOMBRIE 2025",
-      heroDesc: "Documentul strategic de orientare și dezvoltare a Școlii Gimnaziale Tansa pentru perioada 2025-2029.",
+      keywords: "pdi plan dezvoltare institutionala strategie 2025 2029 aprobare documente 631 dambu swot peste",
+      eyebrow: "DOCUMENTE OFICIALE &bull; APROBAT 2 OCTOMBRIE 2025",
+      heroDesc: "Planul de Dezvoltare Instituțională al Școlii Gimnaziale Tansa pentru perioada 2025–2029 (nr. înreg. 631/07.10.2025).",
       category: "DOCUMENTE OFICIALE",
       paragraphs: [
-        "Școala Gimnazială Tansa anunță aprobarea și publicarea oficială a <strong>Planului de Dezvoltare Instituțională (PDI) pentru perioada 2025-2029</strong>. Documentul stabilește prioritățile strategice, obiectivele educaționale, măsurile de modernizare digitală și investițiile în infrastructura școlară pentru următorii 4 ani."
+        "Școala Gimnazială Tansa publică <strong>Planul de Dezvoltare Instituțională (PDI) pentru perioada 2025–2029</strong> (nr. înreg. 631/07.10.2025), dezbătut și avizat în Consiliul Profesoral din 23.09.2025 și aprobat în Consiliul de Administrație din 02.10.2025, coordonat de prof. Dâmbu Ion.",
+        "Documentul cuprinde diagnoza mediului intern (analiza cantitativă, calitativă și S.W.O.T.) și extern (analiza P.E.S.T.E.), viziunea, misiunea și țintele strategice pentru nivelurile preșcolar, primar și gimnazial (curriculum, resurse umane, resurse materiale și financiare, relații comunitare), precum și planul de monitorizare și bugetul estimativ."
       ],
       actionBox: {
         type: "download",
         borderLeftColor: "var(--blue)",
-        title: "Planul de Dezvoltare Instituțională 2025-2029.pdf",
+        title: "Planul de Dezvoltare Instituțională al Școlii Gimnaziale Tansa 2025–2029.pdf",
         meta: "Document PDF oficial &bull; 50 pagini &bull; 5.9 MB",
         btnText: "Deschide PDF",
         url: "documente/pdi-tansa-2025-2029.pdf"
@@ -79,19 +80,19 @@
     },
     {
       id: "modernizare-sali",
-      title: "Dotări moderne pentru sălile de clasă",
+      title: "Școala din Tansa beneficiază de un proiect european pentru dotarea și modernizarea sălilor de clasă",
       url: "noutate.html?id=modernizare-sali",
       date: "2025-03-19",
       dateFormatted: "19 martie 2025",
-      excerpt: "Școala Gimnazială Tansa beneficiază de o investiție de 533.000 lei pentru mobilier, echipamente digitale și materiale didactice.",
+      excerpt: "Investiție în valoare totală de 533.000 de lei, finanțată prin Consiliul Județean Iași, pentru mobilier școlar nou, echipamente digitale moderne și materiale didactice de ultimă generație.",
       isNew: false,
-      keywords: "pnrr dotari moderne mobilier echipamente digitale 533000 lei investitie modernizare",
+      keywords: "proiect european consiliul judetean iasi dotari moderne mobilier echipamente digitale materiale didactice 533000 lei investitie modernizare adminis",
       eyebrow: "INVESTIȚII ȘI MODERNIZARE &bull; 19 MARTIE 2025",
-      heroDesc: "Școala Gimnazială Tansa beneficiază de un proiect european în valoare de 533.000 lei pentru dotarea și modernizarea sălilor de clasă.",
+      heroDesc: "Școala Gimnazială din comuna Tansa beneficiază de o investiție totală de 533.000 de lei pentru dotarea și modernizarea sălilor de clasă.",
       category: "PROIECT EUROPEAN",
       paragraphs: [
-        "Școala Gimnazială Tansa derulează un proiect european important pentru dotarea și modernizarea sălilor de clasă, a cabinetelor de specialitate și a spațiilor de învățământ, finanțat prin Planul Național de Redresare și Reziliență (PNRR).",
-        "Proiectul include achiziția de mobilier modern ergonomic, table inteligente interactive, sisteme audio-video avansate, laptopuri pentru cadrele didactice și elevi, precum și materiale didactice de ultimă generație destinate atât corpului principal al școlii, cât și Structurii Suhuleț."
+        "Școala Gimnazială din comuna Tansa, județul Iași, beneficiază de un proiect european de modernizare și dotare implementat de <strong>Consiliul Județean Iași</strong> pentru îmbunătățirea condițiilor de învățământ din mediul rural.",
+        "Valoarea totală a investițiilor destinate unității este de <strong>533.000 de lei</strong>, fondurile fiind alocate pentru achiziționarea de mobilier școlar nou (ergonomic și funcțional), echipamente digitale moderne care facilitează accesul la resurse online și materiale didactice de ultimă generație, în sprijinul elevilor și al cadrelor didactice."
       ],
       actionBox: {
         type: "link",
