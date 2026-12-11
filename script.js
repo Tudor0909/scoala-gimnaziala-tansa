@@ -29,13 +29,38 @@
 
   const NOUTATI_DATABASE = [
     {
+      id: "raport-legea-544-2026",
+      title: "Raport de evaluare a implementării Legii nr. 544/2001 (2026)",
+      url: "noutate.html?id=raport-legea-544-2026",
+      date: "2026-12-11",
+      dateFormatted: "11 dec. 2026",
+      excerpt: "A fost publicat Raportul de evaluare a implementării Legii nr. 544/2001 privind liberul acces la informațiile de interes public pentru anul 2026. Deschideți pagina dedicată și documentul PDF.",
+      isNew: true,
+      keywords: "raport evaluare legea 544 2001 informatii interes public transparenta 2026 documente oficiale pdf",
+      eyebrow: "DOCUMENTE OFICIALE &bull; PUBLICAȚIE 11 DECEMBRIE 2026",
+      heroDesc: "Raportul anual de evaluare internă privind aplicarea procedurilor de acces la informații de interes public la Școala Gimnazială Tansa în anul 2026.",
+      category: "DOCUMENTE OFICIALE",
+      paragraphs: [
+        "Școala Gimnazială Tansa publică <strong>Raportul de evaluare a implementării Legii nr. 544/2001 pentru anul 2026</strong>, document oficial privind asigurarea liberului acces la informațiile de interes public.",
+        "Raportul prezintă situația resurselor, modalitățile de publicare din oficiu și statistica solicitărilor de informații de interes public primite și soluționate favorabil la nivelul unității de învățământ pe parcursul anului 2026."
+      ],
+      actionBox: {
+        type: "download",
+        borderLeftColor: "var(--blue)",
+        title: "Raport de evaluare — Legea nr. 544/2001 (2026).pdf",
+        meta: "Document PDF oficial &bull; 6 pagini &bull; 0.8 MB",
+        btnText: "Deschide PDF",
+        url: "documente/raport-evaluare-legea-544-2026.pdf"
+      }
+    },
+    {
       id: "pdi-2025-2029",
       title: "Planul de Dezvoltare Instituțională (PDI 2025-2029)",
       url: "noutate.html?id=pdi-2025-2029",
       date: "2025-10-02",
       dateFormatted: "2 oct. 2025",
       excerpt: "A fost aprobat și publicat Planul de Dezvoltare Instituțională al Școlii Gimnaziale Tansa pentru perioada 2025-2029. Deschideți pagina dedicată și documentul PDF.",
-      isNew: true,
+      isNew: false,
       keywords: "pdi plan dezvoltare institutionala strategie 2025 2029 aprobare documente",
       eyebrow: "DOCUMENTE OFICIALE &bull; PUBLICAȚIE 2 OCTOMBRIE 2025",
       heroDesc: "Documentul strategic de orientare și dezvoltare a Școlii Gimnaziale Tansa pentru perioada 2025-2029.",
@@ -413,10 +438,18 @@
     {
       title: "Documente oficiale",
       eyebrow: "Documente",
-      desc: "Documente oficiale, regulamente, formulare și acte ale Școlii Gimnaziale Tansa",
+      desc: "Documente oficiale, rapoarte, planuri strategice și acte ale Școlii Gimnaziale Tansa",
       badge: "Documente",
-      url: "documente.html",
-      keywords: "documente oficiale regulament formulare acte secretariat fisiere"
+      url: "resurse.html#documente",
+      keywords: "documente oficiale regulament formulare acte secretariat fisiere rapoarte"
+    },
+    {
+      title: "Raport de evaluare — Legea nr. 544/2001 (2026)",
+      eyebrow: "Transparență instituțională",
+      desc: "Raportul de evaluare a implementării Legii nr. 544/2001 privind accesul la informațiile de interes public în anul 2026 (PDF oficial, 6 pagini, 0.8 MB)",
+      badge: "Documente",
+      url: "documente/raport-evaluare-legea-544-2026.pdf",
+      keywords: "raport evaluare legea 544 2001 informatii interes public transparenta 2026 document oficial pdf"
     },
     {
       title: "Orar clase",
