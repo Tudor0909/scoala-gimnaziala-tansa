@@ -30,24 +30,24 @@
   const NOUTATI_DATABASE = [
     {
       id: "raport-legea-544-2026",
-      title: "Raport de evaluare a implementării Legii nr. 544/2001 (2026)",
+      title: "Raport de evaluare a implementării Legii nr. 544/2001 în anul 2026",
       url: "noutate.html?id=raport-legea-544-2026",
       date: "2026-12-11",
       dateFormatted: "11 dec. 2026",
-      excerpt: "A fost publicat Raportul de evaluare a implementării Legii nr. 544/2001 privind liberul acces la informațiile de interes public pentru anul 2026. Deschideți pagina dedicată și documentul PDF.",
+      excerpt: "Raport de evaluare internă privind aplicarea procedurilor de acces la informații de interes public la Școala Gimnazială Tansa în anul 2026 (46 de solicitări primite și soluționate favorabil, 0 respinse).",
       isNew: true,
-      keywords: "raport evaluare legea 544 2001 informatii interes public transparenta 2026 documente oficiale pdf",
+      keywords: "raport evaluare implementare legea 544 2001 informatii interes public transparenta 2026 documente oficiale pdf paduraru dambu",
       eyebrow: "DOCUMENTE OFICIALE &bull; PUBLICAȚIE 11 DECEMBRIE 2026",
-      heroDesc: "Raportul anual de evaluare internă privind aplicarea procedurilor de acces la informații de interes public la Școala Gimnazială Tansa în anul 2026.",
+      heroDesc: "Raport de evaluare internă finalizat în urma aplicării procedurilor de acces la informații de interes public la Școala Gimnazială Tansa în anul 2026.",
       category: "DOCUMENTE OFICIALE",
       paragraphs: [
-        "Școala Gimnazială Tansa publică <strong>Raportul de evaluare a implementării Legii nr. 544/2001 pentru anul 2026</strong>, document oficial privind asigurarea liberului acces la informațiile de interes public.",
-        "Raportul prezintă situația resurselor, modalitățile de publicare din oficiu și statistica solicitărilor de informații de interes public primite și soluționate favorabil la nivelul unității de învățământ pe parcursul anului 2026."
+        "Școala Gimnazială Tansa publică <strong>Raportul de evaluare a implementării Legii nr. 544/2001 în anul 2026</strong>, elaborat de responsabilul de aplicarea Legii nr. 544/2001, prof. Păduraru Anda Elena, și semnat de directorul unității, prof. Dâmbu Ion.",
+        "Raportul de evaluare internă prezintă activitatea unității în aplicarea procedurilor de acces la informații de interes public (apreciată cu calificativul <strong>Bună</strong>): în anul 2026 au fost înregistrate <strong>46 de solicitări</strong> (13 de la persoane fizice și 33 de la persoane juridice), toate fiind <strong>soluționate favorabil</strong>, cu 0 solicitări respinse, 0 reclamații administrative și 0 plângeri în instanță."
       ],
       actionBox: {
         type: "download",
         borderLeftColor: "var(--blue)",
-        title: "Raport de evaluare — Legea nr. 544/2001 (2026).pdf",
+        title: "Raport de evaluare a implementării Legii nr. 544/2001 în anul 2026.pdf",
         meta: "Document PDF oficial &bull; 6 pagini &bull; 0.8 MB",
         btnText: "Deschide PDF",
         url: "documente/raport-evaluare-legea-544-2026.pdf"
@@ -444,12 +444,12 @@
       keywords: "documente oficiale regulament formulare acte secretariat fisiere rapoarte"
     },
     {
-      title: "Raport de evaluare — Legea nr. 544/2001 (2026)",
-      eyebrow: "Transparență instituțională",
-      desc: "Raportul de evaluare a implementării Legii nr. 544/2001 privind accesul la informațiile de interes public în anul 2026 (PDF oficial, 6 pagini, 0.8 MB)",
+      title: "Raport de evaluare a implementării Legii nr. 544/2001 în anul 2026",
+      eyebrow: "Document oficial",
+      desc: "Raport de evaluare internă privind aplicarea procedurilor de acces la informații de interes public la Școala Gimnazială Tansa în anul 2026 (PDF oficial, 6 pagini, 0.8 MB)",
       badge: "Documente",
       url: "documente/raport-evaluare-legea-544-2026.pdf",
-      keywords: "raport evaluare legea 544 2001 informatii interes public transparenta 2026 document oficial pdf"
+      keywords: "raport evaluare implementare legea 544 2001 informatii interes public transparenta 2026 document oficial pdf"
     },
     {
       title: "Orar clase",
